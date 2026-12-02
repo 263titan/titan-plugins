@@ -2,38 +2,27 @@
   "name": "titan-plugins",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
   "projectType": "application",
-  "sourceRoot": "apps/titan-plugins/src",
+  "sourceRoot": "schemas",
   "targets": {
     "build": {
       "executor": "nx:run-commands",
-      "options": {
-        "command": "pnpm --filter titan-plugins build"
-      },
-      "outputs": ["{workspaceRoot}/apps/titan-plugins/dist"]
+      "options": { "command": "pnpm --filter @titan/plugins build" }
     },
     "lint": {
       "executor": "nx:run-commands",
-      "options": {
-        "command": "pnpm --filter titan-plugins lint"
-      }
+      "options": { "command": "pnpm --filter @titan/plugins lint" }
     },
     "test": {
       "executor": "nx:run-commands",
-      "options": {
-        "command": "pnpm --filter titan-plugins test"
-      }
+      "options": { "command": "pnpm --filter @titan/plugins test" }
     },
     "typecheck": {
       "executor": "nx:run-commands",
-      "options": {
-        "command": "echo typecheck"
-      }
+      "options": { "command": "pnpm --filter @titan/plugins lint" }
     },
     "package": {
       "executor": "nx:run-commands",
-      "options": {
-        "command": "pnpm --filter titan-plugins package"
-      }
+      "options": { "command": "pnpm --filter @titan/plugins package" }
     }
   },
   "tags": ["scope:public", "type:plugin"]
