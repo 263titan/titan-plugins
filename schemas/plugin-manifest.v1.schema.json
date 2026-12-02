@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://schemas.titan101.dev/plugin-manifest.v1.schema.json",
+  "$id": "urn:titan101:plugin-manifest:v1",
   "title": "Titan Plugin Manifest v1",
   "type": "object",
   "additionalProperties": false,
