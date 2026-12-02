@@ -21,7 +21,7 @@ for (const key of schema.required) {
 if (schema.properties.manifestVersion?.const !== 1) {
   throw new Error("Unsupported manifest version contract");
 }
-if (schema.properties.entrypoint?.pattern !== "^(?!/)(?!.*\\\\.\\\\.)[A-Za-z0-9_./-]+$") {
+if (schema.properties.entrypoint?.pattern !== "^(?!/)(?!.*\\.\\.)[A-Za-z0-9_./-]+$") {
   throw new Error("Entrypoint must reject absolute paths and parent traversal");
 }
 const capabilities = schema.properties.capabilities?.items?.enum;
