@@ -1,1 +1,11 @@
-{"name":"@titan/plugins","version":"0.1.0","private":false,"scripts":{"build":"echo build","lint":"echo lint","test":"echo test","package":"echo package"}}
+{
+  "name": "@titan/plugins",
+  "version": "0.1.0",
+  "private": false,
+  "scripts": {
+    "build": "node scripts/validate.mjs",
+    "lint": "node --check scripts/validate.mjs && node --check test/manifest-schema.test.cjs && node scripts/validate.mjs",
+    "test": "node --test test/*.test.cjs",
+    "package": "pnpm run build"
+  }
+}
